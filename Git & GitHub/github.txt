@@ -1,0 +1,47 @@
+Conceptos y comandos de git
+
+git config global: Nos permite configurar github globalmente en nuestro ordenador
+
+git config global user.name "Nombre" : Nos permite poner el nombre a todos los repositorios a de nuestro ordenador
+
+git config global user.email "Roejose12@gmail.com" : Nos permite poner el email a todos los repositorios a de nuestro ordenador
+
+Git init: Con esto indicamos en que directorio queremos inicializar git
+
+git branch -m main: Con esto podemos cambiar el nombre de una rama 
+
+git add . : Con esto listaremos todos los ficheros (archivos) para guardad en nuestro repositorio y poder establecer checkpoints (commits)
+
+git add nombre : estableceremos ficheros como listos segun su nombre para guardar en nuestro repositorio
+
+Commits: Los commits se pueden ver como un checkpoint o fotografias que uno va tomando en distintas etapas de nuestro proyecto para que si en un futuro algo no funciona como esperabamos podemos volver a ese checkpoint o fotografia.
+
+git commit -m "Primer commit": Este comando nos permite hacer un commit(checkpoint) en el que tambien podemos agregarle un comentario a ese checkpoint gracias a -m. Es importante siempre hacer comentarios luego de un commit
+
+Git status: Nos muestra los ficheros que estan listos para ser commiteados
+
+Git log: Nos muestra el historial de commit que alguien a hecho en un repositorio 
+
+Git checkout nombre_fichero: Los cambios hechos luego de el commit se borraran y se actualizara al que yo tenia justo cuando hice el ultimo commit.
+En otras palabras, lo que no se a commiteado se borrara y se actualizara el fichero como estaba justo en el momento que se hizo commit.
+
+Git reset: Nos permite volver a el commit anterior afectando el historial y la ram
+
+Git log --graph: nos muestra los cambios que se han hecho como si fuera una rama, en orden cronlogocio, el commit mas reciente se posiciona en el top
+
+Git log --graph --pretty=oneline: Nos muestra el historial de commit en una sola linea
+
+git log --decorate --all --oneline: Nos muestra los commits de todas las ramas, ayudandonos a identificar en cuales commits(checkpoint) se encuentra cada 
+rama
+
+git config --global alias.nombre "comando a guardar sin el git" : Nos permite almacenar comandos que son largos que nosotros utilicemos a menudo identificandolos con ese alias que establecemos
+
+git diff: Nos dice que archivo a sido modificado y que se ha integrado o cambiado
+
+Head: Nos indica en que parte de nuestro repositorio nos encontramos trabajando
+
+git reflog: Guarda todas las partes en las que hemos estado trabajando en nuestro repositorio.
+
+git branch nombre: Con esto podemos crear una nueva rama
+
+git switch nombre_rama: Con esto podemos movernos a una rama

@@ -1,0 +1,10 @@
+Comandos basicos en la terminal
+
+cd: Nos sirve para cambiar el directorio
+pws: Nos sirve para ver el directorio que nos encontramos
+
+Ls: Nos dice los directorios que podemos desplazarnos o en otras palabras nos muestra el contenido de la carpeta en la que estamos
+ 
+mkdir "Nombre": Con este comando podemos crear una carpeta en el directorio que nos encontramos.
+
+cd.. : Con este comando podemos volver una carpeta atras
