@@ -4,15 +4,15 @@ import Featsec from './FeatSecThree'
 const FSectionthree = () => {
     return (
     <section className='w-full py-16 flex flex-col items-center'>
-      <div className="w-full flex flex-col items-center justify-center px-4 mb-20">
+      <div className="flex flex-col items-center justify-center px-4 mb-20">
       {/* Contenedor de las frases en naranja */}
-        <div className="flex flex-col items-center justify-center gap-2 md:gap-4 text-[#FF5100] font-bold text-[24px] md:text-[40px] uppercase tracking-tighter text-center leading-tight mb-8">
+        <div className="flex  flex-col md:flex-row md:justify-between  gap-2 md:gap-4 text-[#FF5100] font-bold text-[24px] md:text-[40px] uppercase tracking-tighter text-center leading-tight mb-8">
     
-          <span className="block text-[18px] font-light text-[#FF5100]">All Engineered</span>
+          <span className="block md:text-[32px] text-[18px] font-light text-[#FF5100]">All Engineered</span>
     
-          <span className="block text-[18px] mt-4 text-[#FF5100] font-light">All Customizable</span>
+          <span className="block md:text-[32px] text-[18px] mt-4 text-[#FF5100] font-light">All Customizable</span>
           
-          <span className="block text-[18px] font-light w-full text-[#FF5100] md:max-w-none">
+          <span className="block md:text-[32px] text-[18px] font-light w-full text-[#FF5100] md:max-w-none">
             All easy to present <br className="hidden md:block" /> 
             and easier to sell
           </span>

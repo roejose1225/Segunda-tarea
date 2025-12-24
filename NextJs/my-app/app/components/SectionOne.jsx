@@ -1,7 +1,7 @@
 const SectionOne = () => {
   return (
   <section className="w-full py-12 mt-15 px-4 md:py-20">
-    <div className=" w-[90%] max-w-[1063px] flex flex-col items-center">
+    <div className=" w-[90%] max-w-[1063px] flex flex-col justify-center items-center">
     
       <div className="flex items-start gap-4 md:gap-6">
      
@@ -9,7 +9,7 @@ const SectionOne = () => {
           1
         </span>
       
-        <h2 className="text-[32px] md:text-[56px] font-medium text-[#FF5100] leading-[1.1] tracking-tight">
+        <h2 className=" md:text-[40px] text-[56px] font-medium text-[#FF5100] leading-[1.1] tracking-tight">
         For those who build, design, sell, and elevate spaces.
         </h2>
       </div>
